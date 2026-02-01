@@ -1,0 +1,33 @@
+{
+  "name": "headlines-cli",
+  "version": "1.0.0",
+  "description": "Fetch news headlines from free sources (HN, Reddit, RSS) with zero API keys",
+  "main": "index.js",
+  "bin": {
+    "headlines": "bin/headlines.js"
+  },
+  "scripts": {
+    "test": "echo 'No tests yet'"
+  },
+  "keywords": [
+    "news",
+    "headlines",
+    "hackernews",
+    "reddit",
+    "rss",
+    "cli"
+  ],
+  "author": "Bagalobsta <bagalobsta@protonmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bagalobsta/bagalobsta-skills.git"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
